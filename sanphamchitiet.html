@@ -428,27 +428,27 @@
             align-items: center;
         }
 
-        .subscription-box {
-            display: flex;
+        .subscription-box input[type="email"] {
             width: 100%;
-            max-width: 200px; /* Làm gọn để không lấn sang cột bên */
-        }
-
-        .subscription-box input {
-            flex: 1;
             padding: 10px;
-            border: 1px solid #ddd;
+            border: 1px solid #ccc;
+            margin-bottom: 10px;
             font-size: 14px;
-            max-width: 140px; /* Giới hạn width input */
+            box-sizing: border-box;
         }
-
         .subscription-box button {
-            padding: 10px 15px;
-            background: #000;
-            color: #fff;
+            width: 100%;
+            padding: 10px;
+            background-color: #DD0000; /* Màu đỏ */
+            color: white;
             border: none;
             cursor: pointer;
+            font-weight: bold;
             font-size: 14px;
+            transition: background-color 0.3s;
+        }
+        .subscription-box button:hover {
+            background-color: #aa0000;
         }
 
         @media (max-width: 768px) {
