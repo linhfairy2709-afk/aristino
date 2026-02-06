@@ -1,0 +1,727 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Áo Khoác Len Nam Hoa Tiết Aristino Business 1WJU02B5O</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <style>
+        /* CSS từ file style.css mẫu, điều chỉnh để khớp với hình ảnh */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: "Montserrat", sans-serif;
+            font-optical-sizing: auto;
+            font-weight: normal;
+            font-style: normal;
+            color: #000;
+        }
+
+        .container {
+            max-width: 2000px;
+            margin: auto;
+            padding-left: 25px;
+            padding-right: 25px;
+        }
+
+        .navbar {
+            display: flex;
+            align-items: center;
+            padding: 20px;
+        }
+
+        nav {
+            flex: 1;
+            text-align: right;
+        }
+
+        nav ul {
+            display: inline-block;
+            list-style-type: none;
+        }
+
+        nav ul li {
+            display: inline-block;
+            margin-right: 20px;
+        }
+
+        a {
+            text-decoration: none;
+            color: #555;
+        }
+
+        p {
+            color: #555;
+        }
+
+        /* Breadcrumb */
+        .breadcrumb {
+            padding: 10px 0;
+            font-size: 14px;
+            color: #000;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .breadcrumb a {
+            color: #000;
+            text-decoration: none;
+        }
+
+        /* Product Detail */
+        .product-detail {
+            display: flex;
+            margin: 20px 0;
+            gap: 20px;
+        }
+
+        .product-images {
+            flex: 1;
+            display: flex;
+            flex-direction: column;
+        }
+
+        .thumbnails {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            order: 2;
+        }
+
+        .thumbnails img {
+            width: 100px;
+            height: 150px;
+            cursor: pointer;
+            border: 1px solid #ddd;
+            object-fit: cover;
+        }
+
+        .thumbnails img:hover,
+        .thumbnails img.active {
+            border: 1px solid #000;
+        }
+
+        .main-image {
+            width: 100%;
+            max-height: 600px;
+            margin-bottom: 20px;
+            object-fit: cover;
+            order: 1;
+        }
+
+        .product-info {
+            flex: 1;
+        }
+
+        .product-info h1 {
+            font-size: 24px;
+            margin-bottom: 5px;
+            font-weight: normal;
+        }
+
+        .product-code {
+            font-size: 14px;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        .product-price {
+            font-size: 24px;
+            margin-bottom: 20px;
+            font-weight: normal;
+        }
+
+        .color-select label {
+            font-size: 14px;
+            display: block;
+            margin-bottom: 5px;
+        }
+
+        .color-options {
+            display: flex;
+            gap: 10px;
+        }
+
+        .color-option {
+            width: 30px;
+            height: 30px;
+            display: inline-block;
+            border: 1px solid #ddd;
+            cursor: pointer;
+        }
+
+        .color-option:hover,
+        .color-option.selected {
+            border: 2px solid #000;
+        }
+
+        .size-select {
+            margin: 20px 0;
+        }
+
+        .size-options {
+            display: flex;
+            gap: 10px;
+        }
+
+        .size-options button {
+            padding: 10px 20px;
+            border: 1px solid #ddd;
+            background: #fff;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        .size-options button.active {
+            border: 2px solid #000;
+        }
+
+        .add-to-cart {
+            width: 100%;
+            padding: 15px;
+            background: #000;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            margin-bottom: 10px;
+            font-size: 16px;
+        }
+
+        .wishlist {
+            width: 100%;
+            padding: 15px;
+            border: 1px solid #000;
+            background: #fff;
+            cursor: pointer;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-size: 16px;
+        }
+
+        .wishlist i {
+            margin-right: 10px;
+        }
+
+        .delivery-info {
+            font-size: 14px;
+            line-height: 1.6;
+            margin-top: 20px;
+        }
+
+        .delivery-info p {
+            margin-bottom: 10px;
+            color: #000;
+        }
+
+        /* Tabs */
+        .tabs {
+            margin-top: 40px;
+        }
+
+        .tab-links {
+            display: flex;
+            border-bottom: 1px solid #ddd;
+        }
+
+        .tab-links button {
+            padding: 10px 20px;
+            border: none;
+            background: none;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: normal;
+        }
+
+        .tab-links button.active {
+            border-bottom: 2px solid #000;
+        }
+
+        .tab-content > div {
+            display: none;
+            padding: 20px 0;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .tab-content > div.active {
+            display: block;
+        }
+
+        .tab-content ul {
+            list-style-type: disc;
+            padding-left: 20px;
+            margin-bottom: 20px;
+        }
+
+        .tab-content ul li {
+            margin-bottom: 10px;
+        }
+
+        .tab-content table {
+            width: 50%;
+            border-collapse: collapse;
+            margin-top: 20px;
+        }
+
+        .tab-content th, .tab-content td {
+            border: 1px solid #ddd;
+            padding: 10px;
+            text-align: left;
+            font-size: 14px;
+            font-weight: normal;
+        }
+
+        .tab-content th {
+            background: #fff;
+            font-weight: normal;
+        }
+
+        /* Reviews Section */
+        .reviews {
+            margin-top: 20px;
+        }
+
+        .rating-summary {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 14px;
+        }
+
+        .rating-score {
+            font-size: 24px;
+        }
+
+        .stars {
+            color: #ffd700;
+            font-size: 16px;
+        }
+
+        .review-count {
+            color: #666;
+        }
+
+        .review-btn {
+            padding: 10px 20px;
+            border: 1px solid #000;
+            background: #fff;
+            cursor: pointer;
+            font-size: 14px;
+            margin-top: 20px;
+            display: inline-block;
+        }
+
+        /* Footer từ style.css, điều chỉnh subscription-box để gọn */
+        footer {
+            background: #EEEEEE;
+            color: #000;
+            padding: 50px 0;
+            width: 100vw;
+            position: relative;
+            left: 50%;
+            right: 50%;
+            margin-left: -50vw;
+            margin-right: -50vw;
+        }
+
+        .container1 {
+            max-width: 1300px;
+            margin: 0 auto;
+            padding-left: 25px;
+            padding-right: 25px;
+        }
+
+        .row1 {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: flex-start;
+            align-items: flex-start;
+            gap: 20px 0;
+        }
+
+        .row1 > div {
+            padding: 0 15px;
+            box-sizing: border-box;
+            min-width: 180px;
+            text-align: left;
+        }
+
+        .footer-col-1 {
+            flex-basis: 30%;
+        }
+
+        .footer-col-2,
+        .footer-col-3,
+        .footer-col-4,
+        .footer-col-5 {
+            flex-basis: 17.5%;
+        }
+
+        footer h3 {
+            color: #000;
+            font-size: 16px;
+            font-weight: bold;
+            margin-bottom: 25px;
+            text-transform: uppercase;
+        }
+
+        .footer-col-1 h1 {
+            font-size: 28px;
+            font-weight: bold;
+            margin-bottom: 15px;
+        }
+
+        .footer-col-1 p {
+            margin-bottom: 8px;
+            font-size: 14px;
+            color: #000;
+            line-height: 1.4;
+        }
+
+        .footer-col-1 img {
+            max-width: 160px;
+            margin-top: 15px;
+            height: auto;
+        }
+
+        .footer-col-2 ul,
+        .footer-col-4 ul,
+        .footer-col-5 ul {
+            list-style: none;
+            padding: 0;
+            text-align: left;
+        }
+
+        .footer-col-2 li,
+        .footer-col-4 li,
+        .footer-col-5 li {
+            margin-bottom: 10px;
+            font-size: 14px;
+            color: #555;
+            cursor: pointer;
+            transition: color 0.3s;
+        }
+
+        .footer-col-2 li:hover,
+        .footer-col-4 li:hover,
+        .footer-col-5 li:hover {
+            color: #DD0000;
+        }
+
+        .footer-col-4 li i {
+            margin-right: 10px;
+            width: 20px;
+        }
+
+        .footer-col-4 li a {
+            text-decoration: none;
+            color: inherit;
+            display: flex;
+            align-items: center;
+        }
+
+        .subscription-box {
+            display: flex;
+            width: 100%;
+            max-width: 200px; /* Làm gọn để không lấn sang cột bên */
+        }
+
+        .subscription-box input {
+            flex: 1;
+            padding: 10px;
+            border: 1px solid #ddd;
+            font-size: 14px;
+            max-width: 140px; /* Giới hạn width input */
+        }
+
+        .subscription-box button {
+            padding: 10px 15px;
+            background: #000;
+            color: #fff;
+            border: none;
+            cursor: pointer;
+            font-size: 14px;
+        }
+
+        @media (max-width: 768px) {
+            .row1 > div {
+                flex-basis: 100%;
+            }
+
+            .subscription-box {
+                max-width: 100%;
+            }
+
+            .subscription-box input {
+                max-width: none;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- Header từ file mẫu, logo link to index.html -->
+    <div class="container">
+        <div class="navbar">
+            <div class="logo">
+                <a href="index.html">
+                    <img src="images/logo.png" width="125px" alt="Logo">
+                </a>
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">TRANG CHỦ</a></li>
+                    <li><a href="sanpham.html">SẢN PHẨM</a></li>
+                    <li><a href="">THƯƠNG HIỆU</a></li>
+                    <li><a href="">LIÊN HỆ</a></li>
+                    <li><a href="">TÀI KHOẢN</a></li>
+                </ul>
+            </nav>
+            <img src="images/sanphammoi.png" width="25px" height="25px" alt="cart">
+        </div>
+    </div>
+
+    <!-- Nội dung trang, giống hình mẫu -->
+    <div class="container">
+        <div class="breadcrumb">
+            <a href="index.html">Trang chủ</a> / <a href="sanpham.html">Áo</a> / <a href="sanpham.html">Áo khoác</a> / Áo Khoác Len Nam Hoa Tiết Aristino Business 1WJU02B5O
+        </div>
+
+        <div class="product-detail">
+            <div class="product-images">
+                <img id="mainImage" class="main-image" src="https://placehold.co/500x600/cccccc/000000?text=Main+Image+500x600" alt="Main Product">
+                <div class="thumbnails">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 1">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 2">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 3">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 4">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 5">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 6">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 7">
+                    <img src="https://placehold.co/100x150/cccccc/000000?text=Thumb+100x150" onclick="changeImage(this)" alt="Thumb 8">
+                </div>
+            </div>
+
+            <div class="product-info">
+                <h1>Áo Khoác Len Nam Hoa Tiết Aristino Business 1WJU02B5O</h1>
+                <div class="product-code">Mã sản phẩm: 1WJU02B5O</div>
+                <div class="product-form">Form Dáng: Dáng suông/Regular</div>
+                <div class="product-price">6.850.000đ (Giá đã bao gồm VAT)</div>
+                <div class="color-select">
+                    <label>Màu sắc:</label>
+                    <div class="color-options">
+                        <div class="color-option selected" style="background-color: #8B4513;" onclick="selectColor(this)"></div>
+                        <div class="color-option" style="background-color: #000000;" onclick="selectColor(this)"></div>
+                        <div class="color-option" style="background-color: #808080;" onclick="selectColor(this)"></div>
+                        <div class="color-option" style="background-color: #00008B;" onclick="selectColor(this)"></div>
+                    </div>
+                </div>
+                <div class="size-select">
+                    <label>Bảng size</label>
+                    <div class="size-options">
+                        <button onclick="selectSize(this)">M</button>
+                        <button onclick="selectSize(this)">L</button>
+                        <button onclick="selectSize(this)">XL</button>
+                        <button onclick="selectSize(this)">XXL</button>
+                    </div>
+                    <a href="#">Hướng dẫn chọn size</a>
+                </div>
+                <button class="add-to-cart">THÊM VÀO GIỎ</button>
+                <button class="wishlist"><i class="fa fa-heart"></i> Yêu thích</button>
+                <div class="delivery-info">
+                    <p>Thời gian giao hàng dự kiến: Từ 3 đến 5 ngày kể từ ngày đặt hàng.</p>
+                    <p>Mua tại showroom</p>
+                    <p>Đổi hàng trong 30 ngày với sản phẩm còn nguyên tem mác, chưa qua sử dụng, giặt.</p>
+                    <p>- Chất tay: Han che su dung chat tay manh. Su dung chat tay trung tinh hoac bot giat danh cho vai len, hoa do muon truong gay ra.</p>
+                    <p>- Ui: Ui o nhiet do thap duoi 110 do C. Ui bang ban ui hoi nuoc de tranh bi phai mau.</p>
+                    <p>- San pham biet dang, giam gia, hoa khong co chung tur mua hang.</p>
+                    <p>- San pham da duoc su chua o mot noi khac.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="tabs">
+            <div class="tab-links">
+                <button class="active" onclick="openTab(event, 'description')">Chi tiết sản phẩm</button>
+                <button onclick="openTab(event, 'policy')">Chính sách đổi & hoàn trả</button>
+                <button onclick="openTab(event, 'reviews')">Đánh giá & Nhận xét</button>
+            </div>
+            <div class="tab-content">
+                <div id="description" class="active">
+                    <ul>
+                        <li>Tên sản phẩm: Áo Khoác Len Nam Hoa Tiết Aristino Business 1WJU02B5O</li>
+                        <li>Mã sản phẩm: 1WJU02B5O</li>
+                        <li>Form Dáng: Dáng suông/Regular</li>
+                        <li>Thiết kế: Áo khoác len Aristino Business thuộc dòng cao cấp với form dáng Regular suông, thoải mái khi mặc và dễ dàng kết hợp với các trang phục khác. Khóa kéo cao cấp, mền mịn cùng thiết kế cổ đứng giúp nâng đỡ tốt hơn.</li>
+                        <li>Chất liệu: 100% Nylon cốt tiên cho bề mặt, sợi Jacquard hoa tiết. Xanh tím than 10 Jacquard hoa tiết Nâu.</li>
+                        <li>Size: M/L/XL/XXL</li>
+                        <li>Sản xuất: Trung Quốc</li>
+                    </ul>
+                    <h3>Hướng dẫn sử dụng</h3>
+                    <p>Giặt bằng nước lạnh không quá 30°C, Giặt riêng với các màu sắc khác để tránh bị phai màu. Phơi nơi thoáng mát, tránh ánh nắng trực tiếp để giữ màu vải tốt hơn. Là ở nhiệt độ thấp, sử dụng bàn là hơi nước nếu có thể. Lưu ý: Hình ảnh chỉ mang tính chất minh họa. Sản phẩm thực tế có thể khác biệt về màu sắc so với hình ảnh minh họa do ánh sáng khi chụp ảnh hoặc do màn hình thiết bị của khách hàng.</p>
+                </div>
+                <div id="policy">
+                    <h3>1. Quy định chính sách Bảo hành</h3>
+                    <ul>
+                        <li>Bảo hành là khắc phục những lỗi hỏng hóc, sự cố kỹ thuật xảy ra do lỗi của nhà sản xuất trong thời hạn bảo hành và hỗ trợ khắc phục hư hại phải sinh trong quá trình sử dụng của khách hàng.</li>
+                        <li>Bảo hành không được chấp nhận trong các trường hợp sau: Sản phẩm không còn nguyên vẹn, bị hỏng do sử dụng sai cách, do tác động ngoại lực, do cháy nổ hoặc do thiên tai.</li>
+                        <li>Thời hạn bảo hành được xác định: Từ ngày mua trên chứng từ mua hàng/đơn hàng.</li>
+                        <li>Điều kiện Bảo hành miễn phí: Sản phẩm bị lỗi sản xuất, bị hỏng do tác động ngoại quan. Không sửa chữa độc mốt hoặc khi khác.</li>
+                        <li>Các trường hợp không được bảo hành</li>
+                        <li>Không bảo hành phụ kiện: Phụ kiện bị hỏng do va đập hoặc làm mất, bị hỏng do mồ hôi, hóa chất trong quá trình sử dụng, hoặc do trầy xước do ngoại lực.</li>
+                        <li>Không nhận các sản phẩm đã qua chỉnh sửa, vá vải, đã bị hỏng, hỏng còn độ, đã keo, chỉ, hóa không có phụ kiện đầy đủ theo thẻ).</li>
+                        <li>Nhúng thiết hại trong quá trình sử dụng: san phẩm bị rách, trầy xước do ngoại lực sử dụng (vá quệt, rách, co keo, dùng quia nãng, ấm mốc, 6 vâng, bac mau do tiếp xuc voi moi hoi, nuoc mua...)</li>
+                        <li>San pham bị bẩn dang, giam gia, hoa không co chung tur mua hang.</li>
+                        <li>San pham da duoc su chua o mot noi khac.</li>
+                    </ul>
+                    <h3>2. Nội dung chính sách Bảo hành:</h3>
+                    <table>
+                        <tr>
+                            <th>Nhóm hàng</th>
+                            <th>Chi tiết</th>
+                        </tr>
+                        <tr>
+                            <td>+ Áo Vest, Jacket, lông vu, đồ (dông cao cdp)</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>+ Áo Polo, T-shirt, Tanktop, Gudn Shorts, Bò dò, Áo Bòo hàn trong 30 ngay</td>
+                            <td>so mi, Ao Len, Quan du, Quan Khaki</td>
+                        </tr>
+                        <tr>
+                            <td>+ Phụ kiện dò vai (ca vat)/Lot Giay</td>
+                            <td>Linh phu kien thay the</td>
+                        </tr>
+                        <tr>
+                            <td>+ Dày lung</td>
+                            <td>Bòo hàn trong 3 thang</td>
+                        </tr>
+                        <tr>
+                            <td>+ Cdp/Tui/Clutch/Vi</td>
+                            <td>Bòo hàn trong 6 thang</td>
+                        </tr>
+                        <tr>
+                            <td>+ Vali</td>
+                            <td></td>
+                        </tr>
+                        <tr>
+                            <td>+ Giay</td>
+                            <td>Bòo hàn trong 12 thang</td>
+                        </tr>
+                        <tr>
+                            <td>+ Ao Da that</td>
+                            <td></td>
+                        </tr>
+                    </table>
+                </div>
+                <div id="reviews">
+                    <div class="rating-summary">
+                        <div class="rating-score">0.0</div>
+                        <div class="stars">
+                            <i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i><i class="fa fa-star"></i>
+                        </div>
+                        <div class="review-count">0 đánh giá</div>
+                    </div>
+                    <button class="review-btn">Viết đánh giá →</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer từ file mẫu -->
+    <footer class="footer">
+        <div class="container1">
+            <div class="row1">
+                <div class="footer-col-1">
+                    <h1>ARISTINO</h1>
+                    <p>Điện thoại: 070 347 0938<br>Email: aristino12@gmail.com</p>
+                    <p>Mã số thuế: 0106486365</p> 
+                    <p>Văn phòng: Tầng 5 Tòa nhà IMC, 62 Trần Quang Khải - P. Tân Định - Q.1 - TP HCM</p>                   
+                    <img src="https://placehold.co/160x50/cccccc/000000?text=DA+THONG+BAO+BCT" alt="Bộ Công Thương">
+                </div>
+                <div class="footer-col-2">
+                    <h3>VỀ CHÚNG TÔI</h3>
+                    <ul>
+                        <li>Liên hệ</li>
+                        <li>Theo dõi đơn hàng</li>
+                        <li>Tuyển dụng</li>
+                        <li>Tin thời trang</li>
+                        <li>Hệ thống cửa hàng</li>
+                    </ul>
+                </div>
+                <div class="footer-col-3">
+                    <h3>THEO DÕI TIN TỨC</h3>
+                    <p style="font-size:14px; margin-bottom: 10px; color:#555;">Đăng ký nhận thông tin và ưu đãi mới nhất.</p>
+                    <div class="subscription-box">
+                        <input type="email" placeholder="Email của bạn" aria-label="Nhập email">
+                        <button>GỬI</button>
+                    </div>
+                </div>
+                <div class="footer-col-4">
+                    <h3>LIÊN HỆ</h3>
+                    <ul>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-tiktok"></i> Tiktok</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-youtube"></i> Youtube</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> Linkedin</a></li>
+                    </ul>
+                </div>
+                <div class="footer-col-5">
+                    <h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+                    <ul>
+                        <li>Chính sách bảo hành</li>
+                        <li>Chính sách bảo mật</li>
+                        <li>Chính sách khách hàng thân thiết</li>
+                        <li>Chính sách giao hàng 2H</li>
+                        <li>Chính sách đổi trả</li>
+                        <li>Câu hỏi thường gặp</li>
+                        <li>Hợp tác nhượng quyền</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        function changeImage(thumb) {
+            document.getElementById('mainImage').src = thumb.src;
+            const thumbs = document.querySelectorAll('.thumbnails img');
+            thumbs.forEach(t => t.classList.remove('active'));
+            thumb.classList.add('active');
+        }
+
+        function selectSize(btn) {
+            const sizes = document.querySelectorAll('.size-options button');
+            sizes.forEach(s => s.classList.remove('active'));
+            btn.classList.add('active');
+        }
+
+        function selectColor(color) {
+            const colors = document.querySelectorAll('.color-option');
+            colors.forEach(c => c.classList.remove('selected'));
+            color.classList.add('selected');
+        }
+
+        function openTab(evt, tabName) {
+            const tabs = document.querySelectorAll('.tab-content > div');
+            tabs.forEach(t => t.classList.remove('active'));
+            document.getElementById(tabName).classList.add('active');
+
+            const buttons = document.querySelectorAll('.tab-links button');
+            buttons.forEach(b => b.classList.remove('active'));
+            evt.currentTarget.classList.add('active');
+        }
+    </script>
+
+</body>
+</html>

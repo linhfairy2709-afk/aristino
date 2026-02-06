@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Đăng nhập</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="javascript.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const script = document.createElement('script');
+            script.src = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js";
+            document.head.appendChild(script);
+        });
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" xintegrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuGWV0g+yY7u211uP8H6h/9A2u7m1V+o6c5l3uT3c4u8S6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="login-container">
+        <div class="left-panel">
+            <div class="logo">
+                <p><strong>Aristino</strong></p>
+            </div>
+            <div class="illustration-area">
+                <img src="your-illustration-image.png" alt="Minh họa sản phẩm thời trang" class="illustration-img">
+            </div>
+            <div class="text-content">
+                <p class="main-text">Tự tin phong thái</p>
+                <p class="sub-text"><strong>Aristino: Thời trang kiến tạo phong cách Quý ông</strong></p>
+            </div>
+        </div>
+
+        <div class="right-panel">
+            <button class="close-btn" aria-label="Đóng">
+                <i class="fa-solid fa-xmark"></i>
+            </button>
+            <div class="login-form-wrapper">
+                <h2 class="welcome-text">Xin chào bạn</h2>
+                <h1 class="main-title">Đăng nhập để tiếp tục</h1>
+                
+                <form action="#" method="POST" class="login-form">
+                    <div class="input-group">
+                        <i class="fa-regular fa-envelope input-icon"></i>
+                        <input type="email" placeholder="Địa chỉ email" required>
+                    </div>
+
+                    <div class="input-group">
+                        <i class="fa-solid fa-lock input-icon"></i>
+                        <input type="password" id="password-field" placeholder="Mật khẩu" required>
+                        <i class="fa-regular fa-eye-slash toggle-password" id="toggle-password"></i>
+                    </div>
+
+                    <div class="options">
+                        <label class="remember-me">
+                            <input type="checkbox"> Nhớ tài khoản
+                        </label>
+                        <a href="#" class="forgot-password">Quên mật khẩu?</a>
+                    </div>
+                    
+                    <button type="submit" class="login-btn">Đăng nhập</button>
+                </form>
+
+                <div class="divider">Hoặc</div>
+
+                <button class="social-login-btn apple">
+                    <i class="fa-brands fa-apple"></i> Đăng nhập với Apple
+                </button>
+                <button class="social-login-btn google">
+                    <i class="fa-brands fa-google"></i> Đăng nhập với Google
+                </button>
+
+                <div class="policy-links">
+                    <p>Bằng việc tiếp tục, bạn đồng ý với <a href="#">Điều khoản sử dụng</a>, <a href="#">Chính sách bảo mật</a>, <a href="#">Quy chế</a>, <a href="#">Chính sách</a> của chúng tôi.</p>
+                </div>
+                
+                <div class="signup-prompt">
+                    <p>Chưa là thành viên? <a href="#" class="signup-link">Đăng ký</a> tại đây</p>
+                </div>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

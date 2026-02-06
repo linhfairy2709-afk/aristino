@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SẢN PHẨM - ARISTINO</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.6.0/css/fontawesome.min.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+    <script src="javascript.js"></script>
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const script = document.createElement('script');
+            script.src = "https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/js/all.min.js";
+            document.head.appendChild(script);
+        });
+    </script>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css" xintegrity="sha512-Fo3rlrZj/k7ujTnHg4CGR2D7kSs0v4LLanw2qksYuGWV0g+yY7u211uP8H6h/9A2u7m1V+o6c5l3uT3c4u8S6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+<body>
+    <div class="product-nav-bar">
+    <div class="product-nav-container">
+
+        <div class="nav-left">
+            <a href="#" class="search-icon"><i class="fa-solid fa-magnifying-glass"></i></a>
+            <a href="#" class="nav-item">Nam</a>
+            <a href="#" class="nav-item">Nữ</a>
+            <a href="#" class="nav-item">Hàng mới</a>
+            <a href="#" class="nav-item">Phụ kiện</a>
+            <a href="#" class="nav-item">Khuyến Mãi</a>
+            </div>
+
+        <div class="nav-logo">
+            <img src="images/logo.png" alt="Logo" width="30"> </div>
+
+        <div class="nav-right">
+            <a href="dangnhap.html" class="right-icon-link login-link">
+                <i class="fa-solid fa-user"></i> Đăng nhập
+            </a>
+            <a href="URL_MESSENGER" class="right-icon-link">
+                <i class="fa-brands fa-facebook-messenger"></i> 
+            </a>
+            <a href="URL_GIO_HANG" class="right-icon-link">
+                <i class="fa-solid fa-bag-shopping"></i> 
+            </a>
+             <a href="#" class="right-icon-link more-options">
+                <i class="fa-solid fa-ellipsis"></i>
+            </a>
+        </div>
+    </div>
+</div>
+<div class="product-page-container">
+    
+    <!-- HEADER VÀ BREADCRUMB -->
+    <header class="product-header">
+        <div class="header-left">
+            <div class="breadcrumb">
+                <!-- SỬA ĐỔI: Thêm thẻ <a> cho Trang chủ -->
+                <a href="index.html">Trang chủ</a> / ARISTINO BUSINESS
+            </div>
+            <div class="main-logo">
+                <i class="fa-solid fa-circle-a"></i> ARISTINO BUSINESS
+            </div>
+        </div>
+    </header>
+    
+    <!-- BỐ CỤC CHÍNH -->
+    <div class="main-content-layout">
+
+        <!-- CỘT BỘ LỌC BÊN TRÁI -->
+        <div class="filter-sidebar">
+            <h3 class="filter-title">
+                BỘ LỌC 
+                <i class="fa-solid fa-arrow-left"></i>
+            </h3>
+
+            <!-- KHỐI BỌC NỘI DUNG CUỘN -->
+            <div class="filter-content-wrapper">
+                
+                <!-- NHÃN HÀNG (ĐÃ SỬA: Mỗi lựa chọn một hàng) -->
+                <div class="filter-group">
+                    <h4 class="group-title">NHÃN HÀNG</h4>
+                    <div class="filter-content block-list">
+                        <label class="filter-option">
+                            <input type="checkbox" name="brand" value="Aristino">
+                            Aristino
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" name="brand" value="Aristino Business">
+                            Aristino Business
+                        </label>
+                        <label class="filter-option">
+                            <input type="checkbox" name="brand" value="Aristino Golf">
+                            Aristino Golf
+                        </label>
+                    </div>
+                </div>
+
+                <!-- MÀU SẮC -->
+                <div class="filter-group color-group">
+                    <h4 class="group-title">MÀU SẮC</h4>
+                    <div class="filter-content color-swatches">
+                        <!-- Màu trắng (Cần viền xám) -->
+                        <div class="color-swatch" data-color="white" onclick="toggleColor(this, 'color-white')">
+                            <input type="checkbox" id="color-white">
+                            <span class="color-swatch-inner" style="background-color: white;"></span>
+                        </div>
+                        <!-- Màu đỏ -->
+                        <div class="color-swatch selected" data-color="red" onclick="toggleColor(this, 'color-red')">
+                            <input type="checkbox" id="color-red" checked>
+                            <span class="color-swatch-inner" style="background-color: #E75357;"></span>
+                        </div>
+                        <!-- Màu xanh lá đậm -->
+                        <div class="color-swatch" data-color="darkgreen" onclick="toggleColor(this, 'color-darkgreen')">
+                            <input type="checkbox" id="color-darkgreen">
+                            <span class="color-swatch-inner" style="background-color: #387B4E;"></span>
+                        </div>
+                        <!-- Màu nâu -->
+                        <div class="color-swatch" data-color="brown" onclick="toggleColor(this, 'color-brown')">
+                            <input type="checkbox" id="color-brown">
+                            <span class="color-swatch-inner" style="background-color: #8C6A5A;"></span>
+                        </div>
+                        <!-- Màu kem/beige -->
+                        <div class="color-swatch" data-color="beige" onclick="toggleColor(this, 'color-beige')">
+                            <input type="checkbox" id="color-beige">
+                            <span class="color-swatch-inner" style="background-color: #D1B898;"></span>
+                        </div>
+                         <!-- Màu xanh navy -->
+                        <div class="color-swatch" data-color="darkblue" onclick="toggleColor(this, 'color-darkblue')">
+                            <input type="checkbox" id="color-darkblue">
+                            <span class="color-swatch-inner" style="background-color: #333946;"></span>
+                        </div>
+                        <!-- Màu xám -->
+                        <div class="color-swatch" data-color="gray" onclick="toggleColor(this, 'color-gray')">
+                            <input type="checkbox" id="color-gray">
+                            <span class="color-swatch-inner" style="background-color: #A0AEC0;"></span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- SẢN PHẨM (GIỮ NGUYÊN 2 CỘT) -->
+                <div class="filter-group product-type-group">
+                    <h4 class="group-title">SẢN PHẨM</h4>
+                    <div class="filter-content product-type-grid">
+                        <label class="filter-option-small"><input type="checkbox"> Áo Blazer</label>
+                        <label class="filter-option-small"><input type="checkbox"> Áo Khoác</label>
+                        
+                        <label class="filter-option-small"><input type="checkbox"> Áo Khoác Da</label>
+                        <label class="filter-option-small"><input type="checkbox"> Áo Polo dài tay</label>
+                        
+                        <label class="filter-option-small"><input type="checkbox"> Áo sơ mi dài tay</label>
+                        <label class="filter-option-small"><input type="checkbox"> Áo Sơ mi dài tay</label>
+                        
+                        <label class="filter-option-small"><input type="checkbox"> Áo sơ mi ngắn tay</label>
+                        <label class="filter-option-small"><input type="checkbox"> Áo Set nỉ</label>
+                        
+                        <label class="filter-option-small"><input type="checkbox"> Áo Vest</label>
+                        <label class="filter-option-small"><input type="checkbox"> Bộ Suit</label>
+                        
+                        <label class="filter-option-small"><input type="checkbox"> Bóp tay</label>
+                        <label class="filter-option-small"><input type="checkbox"> Cà vạt</label>
+
+                        <label class="filter-option-small"><input type="checkbox"> Dây lưng da</label>
+                        <label class="filter-option-small"><input type="checkbox"> Giày da</label>
+                    </div>
+                </div>
+                
+                <!-- KÍCH THƯỚC (ĐÃ SỬA: Sắp xếp 2 cột) -->
+                <div class="filter-group">
+                    <h4 class="group-title">KÍCH THƯỚC</h4>
+                    <div class="filter-content size-grid">
+                        <label class="filter-option-small"><input type="checkbox"> S</label>
+                        <label class="filter-option-small"><input type="checkbox"> M</label>
+                        <label class="filter-option-small"><input type="checkbox"> L</label>
+                        <label class="filter-option-small"><input type="checkbox"> XL</label>
+                        <label class="filter-option-small"><input type="checkbox"> XXL</label>
+                        <label class="filter-option-small"><input type="checkbox"> XXXL</label>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- CỘT DANH SÁCH SẢN PHẨM BÊN PHẢI -->
+        <div class="product-listing-area">
+
+            <!-- THÔNG TIN VÀ SẮP XẾP HÀNG NGANG (ĐÃ SỬA: Thêm khoảng cách) -->
+            <div class="sort-options">
+                <span class="text-sm font-medium">
+                    Tìm thấy <span class="font-bold">240</span> sản phẩm
+                </span>
+                
+                <!-- KHỐI DROPDOWN TƯƠNG TÁC -->
+                <div id="dropdown-container" class="sort-dropdown" onclick="toggleDropdown()">
+                    <span>Sắp xếp</span>
+                    <!-- Icon Mũi tên (ChevronDown) nằm cạnh chữ -->
+                    <i id="dropdown-icon" class="fa-solid fa-chevron-down"></i>
+                    
+                    <!-- Dropdown Menu -->
+                    <div id="dropdown-menu" class="dropdown-menu">
+                        <a href="#">Giá thấp nhất</a>
+                        <a href="#">Giá cao nhất</a>
+                        <a href="#">Sản phẩm mới nhất</a>
+                    </div>
+                </div>
+            </div>
+
+            <!-- DANH SÁCH SẢN PHẨM (Grid) -->
+            <div class="product-grid">
+                
+                <!-- SẢN PHẨM 1: Quần Short Đen -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/sanpham/image.png" onerror="this.onerror=null;this.src='https://placehold.co/400x530/000000/fff?text=AB';" alt="Quần Short Đen" class="product-image">
+                        <span class="new-tag">NEW</span>
+                    </div>
+                    <div class="product-details">
+                        <span class="brand-name">Aristino</span>
+                        <p class="product-name">
+                            <a href="sanphamchitiet.html" class="product-link">Áo sơ mi tay dài nam vải flannel. Oversize</a>
+                        </p>
+                        <span class="price">850,000₫</span>
+                        <!-- VỊ TRÍ MỚI CỦA DẤU CỘNG -->
+                        <div class="add-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                </div>
+                
+                <!-- SẢN PHẨM 2: Quần Short Xanh Navy -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/sanpham/image1.png" onerror="this.onerror=null;this.src='https://placehold.co/400x530/0F2A66/fff?text=AB';" alt="Quần Short Navy" class="product-image">
+                        <span class="new-tag">NEW</span>
+                    </div>
+                    <div class="product-details">
+                        <span class="brand-name">Aristino</span>
+                        <p class="product-name">
+                            <a href="sanphamchitiet.html" class="product-link">Áo sơ mi tay dài nam vải flannel. Fitted</a>
+                        </p>
+                        <span class="price">850,000₫</span>
+                        <!-- VỊ TRÍ MỚI CỦA DẤU CỘNG -->
+                        <div class="add-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                </div>
+                
+                <!-- SẢN PHẨM 3: Placeholder (Mặt cấy lưng...) -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                            <img src="images/sanpham/image2.png" onerror="this.onerror=null;this.src='https://placehold.co/400x530/0F2A66/fff?text=AB';" alt="Quần Short Navy" class="product-image">
+                        <span class="new-tag">NEW</span>
+                    </div>
+                    <div class="product-details">
+                        <span class="brand-name">Aristino</span>
+                        <p class="product-name">
+                            <a href="sanphamchitiet.html" class="product-link">Áo sơ mi tay dài nam .Fitted</a>
+                        </p>
+                        <span class="price">589,000₫</span>
+                        <!-- VỊ TRÍ MỚI CỦA DẤU CỘNG -->
+                        <div class="add-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                </div>
+
+                <!-- SẢN PHẨM 4: Áo sơ mi Kẻ -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/sanpham/image3.png" onerror="this.onerror=null;this.src='https://placehold.co/400x530/C4B7A6/000?text=AB';" alt="Áo Sơ Mi Kẻ" class="product-image">
+                        <span class="new-tag">NEW</span>
+                    </div>
+                    <div class="product-details">
+                        <span class="brand-name">Aristino</span>
+                        <p class="product-name">
+                            <a href="sanphamchitiet.html" class="product-link">Áo cổ trụ Denim sợi Chuối tay dài. Fitted</a>
+                        </p>
+                        <span class="price">687,000₫</span>
+                        <!-- VỊ TRÍ MỚI CỦA DẤU CỘNG -->
+                        <div class="add-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                </div>
+
+                <!-- SẢN PHẨM 5: Áo Polo Xanh -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="images/sanpham/image4" onerror="this.onerror=null;this.src='https://placehold.co/400x530/1A5276/fff?text=AB';" alt="Áo Polo Xanh" class="product-image">
+                    </div>
+                    <div class="product-details">
+                        <span class="brand-name">Aristino</span>
+                        <p class="product-name">
+                            <a href="sanphamchitiet.html" class="product-link">Áo Polo Ngắn Tay Mát Lạnh...</a>
+                        </p>
+                        <span class="price">690,000₫</span>
+                        <!-- VỊ TRÍ MỚI CỦA DẤU CỘNG -->
+                        <div class="add-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                </div>
+                
+                <!-- SẢN PHẨM 6: Giày Da Đen -->
+                <div class="product-card">
+                    <div class="product-image-wrap">
+                        <img src="https://placehold.co/400x530/333333/fff?text=GIAY+DA+DEN" onerror="this.onerror=null;this.src='https://placehold.co/400x530/333333/fff?text=AB';" alt="Giày Da Đen" class="product-image">
+                        <span class="new-tag">NEW</span>
+                    </div>
+                    <div class="product-details">
+                        <span class="brand-name">Aristino Business</span>
+                        <p class="product-name">
+                            <a href="sanphamchitiet.html" class="product-link">Giày Da Oxford Cao Cấp...</a>
+                        </p>
+                        <span class="price">3,500,000₫</span>
+                        <!-- VỊ TRÍ MỚI CỦA DẤU CỘNG -->
+                        <div class="add-icon"><i class="fa-solid fa-plus"></i></div>
+                    </div>
+                </div>
+                
+            </div>
+            <!-- Pagination Placeholder -->
+            <div style="display: flex; justify-content: center; margin-top: 40px; margin-bottom: 20px;">
+                <!-- Có thể thêm phân trang ở đây nếu cần -->
+            </div>
+            <!-- NÚT XEM THÊM SẢN PHẨM (MỚI THÊM) -->
+            <button class="load-more-button" onclick="loadMoreProducts()">
+                XEM THÊM SẢN PHẨM
+            </button>
+            
+            <!-- Pagination Placeholder -->
+            <div style="display: flex; justify-content: center; margin-top: 20px; margin-bottom: 20px;">
+                <!-- Có thể thêm phân trang ở đây nếu cần -->
+            </div>
+        </div>
+    </div>
+</div>
+<!-- ------------FOOTER ĐÃ CẬP NHẬT---------------------- -->
+    <footer class="footer">
+        <div class="container1">
+            <div class="row1">
+                <!-- Cột 1: ARISTINO Logo/Thông tin (25% Width) -->
+                <div class="footer-col-1">
+                    <!-- ARISTINO Header (Thay thế Logo ảnh bằng Text để khớp với hình 2) -->
+                    <h1>ARISTINO</h1>
+                    <p>Điện thoại: 070 347 0938<br>Email: aristino12@gmail.com</p>
+                    <p>Mã số thuế: 0106486365</p> 
+                    <p>Văn phòng: Tầng 5 Tòa nhà IMC, 62 Trần Quang Khải - P. Tân Định - Q.1 - TP HCM</p>                   
+                    <!-- Placeholder cho ảnh Bộ Công Thương -->
+                    <img src="https://placehold.co/160x50/cccccc/000000?text=DA+THONG+BAO+BCT" alt="Bộ Công Thương">
+                </div>
+                
+                <!-- Cột 2: VỀ CHÚNG TÔI (17.5% Width) -->
+                <div class="footer-col-2">
+                    <h3>VỀ CHÚNG TÔI</h3>
+                    <ul>
+                        <li>Liên hệ</li>
+                        <li>Theo dõi đơn hàng</li>
+                        <li>Tuyển dụng</li>
+                        <li>Tin thời trang</li>
+                        <li>Hệ thống cửa hàng</li>
+                    </ul>
+                </div>
+
+                <!-- Cột 3 MỚI: THEO DÕI TIN TỨC (Subscription) (17.5% Width) -->
+                <div class="footer-col-3">
+                    <h3>THEO DÕI TIN TỨC</h3>
+                    <p style="font-size:14px; margin-bottom: 10px; color:#555;">Đăng ký nhận thông tin và ưu đãi mới nhất.</p>
+                    <div class="subscription-box">
+                        <input type="email" placeholder="Email của bạn" aria-label="Nhập email">
+                        <button>GỬI</button>
+                    </div>
+                </div>
+
+                <!-- Cột 4: THEO DÕI (Social Media List) (17.5% Width) -->
+                <div class="footer-col-4">
+                    <h3>LIÊN HỆ</h3>
+                    <ul>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-facebook-f"></i> Facebook</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-instagram"></i> Instagram</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-tiktok"></i> Tiktok</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-youtube"></i> Youtube</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-twitter"></i> Twitter</a></li>
+                        <li><a href="#" target="_blank"><i class="fa-brands fa-linkedin"></i> Linkedin</a></li>
+                    </ul>
+                </div>
+                
+                <!-- Cột 5: CHÍNH SÁCH KHÁCH HÀNG (17.5% Width) -->
+                <div class="footer-col-5">
+                    <h3>CHÍNH SÁCH KHÁCH HÀNG</h3>
+                    <ul>
+                        <li>Chính sách bảo hành</li>
+                        <li>Chính sách bảo mật</li>
+                        <li>Chính sách khách hàng thân thiết</li>
+                        <li>Chính sách giao hàng 2H</li>
+                        <li>Chính sách đổi trả</li>
+                        <li>Câu hỏi thường gặp</li>
+                        <li>Hợp tác nhượng quyền</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    
+</body>
+</html>
